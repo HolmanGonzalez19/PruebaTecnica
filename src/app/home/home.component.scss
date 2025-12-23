@@ -1,0 +1,51 @@
+.container {
+  padding: 1rem;
+
+  @media (max-width: 768px) {
+    padding: 0.5rem;
+  }
+}
+
+/* filtro */
+mat-form-field {
+  width: 100%;
+}
+
+/* tabla */
+table {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+th,td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-size: 14px;
+
+  @media (max-width: 576px) {
+    font-size: 13px;
+    padding: 0.5rem;
+  }
+}
+
+.bold-header th {
+  font-weight: 700;
+}
+
+/* paginador */
+mat-paginator {
+  margin-top: 1rem;
+
+  @media (max-width: 576px) {
+    font-size: 12px;
+  }
+}
